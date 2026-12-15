@@ -41,13 +41,29 @@
 <div align="center">
 
 #### Core & Languages
-🟥 **HTML5** &nbsp;·&nbsp; 🟦 **CSS3** &nbsp;·&nbsp; 🟪 **SASS / SCSS** &nbsp;·&nbsp; 🟨 **JavaScript** &nbsp;·&nbsp; 🟦 **TypeScript**
+![HTML5](https://img.shields.io/badge/HTML5-0B0612?style=for-the-badge&logo=html5&logoColor=FF2A6D)
+![CSS3](https://img.shields.io/badge/CSS3-0B0612?style=for-the-badge&logo=css3&logoColor=38BDF8)
+![SASS](https://img.shields.io/badge/SASS%2FSCSS-0B0612?style=for-the-badge&logo=sass&logoColor=F472B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B0612?style=for-the-badge&logo=javascript&logoColor=FBBF24)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B0612?style=for-the-badge&logo=typescript&logoColor=60A5FA)
 
 #### Frameworks & Libraries
-🟦 **React** &nbsp;·&nbsp; 🟩 **Vue.js** &nbsp;·&nbsp; 🟨 **GSAP** &nbsp;·&nbsp; 🟦 **Tailwind CSS**
+![React](https://img.shields.io/badge/React-0B0612?style=for-the-badge&logo=react&logoColor=22D3EE)
+![Vue.js](https://img.shields.io/badge/Vue.js-0B0612?style=for-the-badge&logo=vue.js&logoColor=34D399)
+![GSAP](https://img.shields.io/badge/GSAP_Animations-0B0612?style=for-the-badge&logo=greensock&logoColor=F59E0B)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0B0612?style=for-the-badge&logo=tailwind-css&logoColor=2DD4BF)
+![Node.js](https://img.shields.io/badge/Node.js-0B0612?style=for-the-badge&logo=nodedotjs&logoColor=A3E635)
 
 #### Tools & Deployment
-🟥 **Git** &nbsp;·&nbsp; ⬜ **GitHub** &nbsp;·&nbsp; 🟦 **VS Code** &nbsp;·&nbsp; 🟨 **Vite** &nbsp;·&nbsp; 🟩 **Netlify** &nbsp;·&nbsp; ⬜ **Vercel**
+![Git](https://img.shields.io/badge/Git-0B0612?style=for-the-badge&logo=git&logoColor=FF2A6D)
+![GitHub](https://img.shields.io/badge/GitHub-0B0612?style=for-the-badge&logo=github&logoColor=FDE68A)
+![VS Code](https://img.shields.io/badge/VS_Code-0B0612?style=for-the-badge&logo=visual-studio-code&logoColor=38BDF8)
+![Figma](https://img.shields.io/badge/Figma-0B0612?style=for-the-badge&logo=figma&logoColor=FB7185)
+![Vite](https://img.shields.io/badge/Vite-0B0612?style=for-the-badge&logo=vite&logoColor=FBBF24)
+![npm](https://img.shields.io/badge/npm-0B0612?style=for-the-badge&logo=npm&logoColor=F43F5E)
+![Netlify](https://img.shields.io/badge/Netlify-0B0612?style=for-the-badge&logo=netlify&logoColor=2DD4BF)
+![Vercel](https://img.shields.io/badge/Vercel-0B0612?style=for-the-badge&logo=vercel&logoColor=FDE68A)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-0B0612?style=for-the-badge&logo=githubpages&logoColor=F59E0B)
 
 </div>
 
