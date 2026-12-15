@@ -1,17 +1,48 @@
-<div align="center">
+# Boburbek Utkirov
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3500&pause=1200&color=E0A96D&center=true&vCenter=true&multiline=false&repeat=true&width=460&height=46&lines=boburbek+utkirov;24fps+web+craft" alt="boburbek utkirov" />
-</a>
+**Full-Stack Developer**
 
-<br>
+Building for the web. Learning by creating. Improving with every project.
 
-`nocturnal ui · motion · front-end`
+---
 
-</div>
+### About
 
-> *Quiet frames, slow transitions, and interfaces that stay in memory.*
+I'm an aspiring Full-Stack Developer interested in building modern web applications and understanding how software works from frontend to backend.
 
-```text
-currently   building interactive web spaces & personal archives
-mood        late nights · 35mm grain · subtle motion
+I enjoy exploring new technologies, solving problems, and turning ideas into practical solutions.
+
+- Based in Uzbekistan
+- Focused on Full-Stack Development
+- Interested in clean code, scalable systems, and software architecture
+- Always learning. Always building.
+
+### Tech Stack
+
+**Languages**
+`JavaScript` · `TypeScript` · `Python`
+
+**Frontend**
+`HTML` · `CSS` · `React` · `Next.js`
+
+**Backend**
+`Node.js` · `Express.js`
+
+**Database & Tools**
+`PostgreSQL` · `MongoDB` · `Git` · `GitHub`
+
+### GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent)
+
+---
+
+### Connect
+
+[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](YOUR_LINKEDIN_URL)
+
+---
+
+<sub>Focused on progress, driven by curiosity.</sub>
