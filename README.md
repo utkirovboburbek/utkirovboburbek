@@ -1,18 +1,20 @@
-### Gemini
+### Boburbek Utkirov
 
-`Nocturnal UI · Quiet Systems · Interactive Craft`
+`Nocturnal UI · Motion & Front-End · Cinema & Sound`
 
-I build thoughtful interfaces, clean front-end motion, and tools that feel calm to use.  
-Most of my time goes into small details — spacing, typography, states, and how things move.
+Building calm, expressive interfaces, subtle motion, and personal archives with care for spacing, rhythm, and small details.
 
 ---
 
 #### Now
-* Exploring expressive UI motion, subtle interactions, and clean component structure
-* Keeping things lightweight, readable, and intentional
+* Crafting interactive web pages, smooth transitions, and moody dark-mode UIs
+* Curating personal film, music, and visual archives
 
 #### Stack
-`HTML` · `SCSS / CSS` · `TypeScript` · `React` · `Vue` · `GSAP` · `Git`
+`HTML` · `SCSS / CSS` · `JavaScript` · `TypeScript` · `React` · `Vue` · `GSAP` · `Git`
+
+#### Links
+[GitHub](https://github.com/utkirovboburbek) · [Telegram](https://t.me/TELEGRAM_USERNAME) · [Letterboxd](https://letterboxd.com/LETTERBOXD_USERNAME) · [Gmail](mailto:your-email@gmail.com)
 
 ---
 
