@@ -1,86 +1,21 @@
-```html
 <div align="center">
 
-  <h1>
-    <font color="#C9BBAA">UTKIROV</font>
-    <br>
-    <font color="#B45A4A">BOBURBEK</font>
-  </h1>
+<!-- Header Banner / Cinematic Still -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0505,50:6b0f1a,100:0d1b1e&height=220&section=header&text=00:00:01%20//%20HONG%20KONG&fontSize=36&fontColor=e0a96d&fontAlignY=45&desc=If%20memories%20could%20be%20canned,%20would%20they%20also%20have%20an%20expiry%20date?&descAlignY=68&descSize=15" width="100%" />
 
-  <p>
-    <font color="#8C8175">
-      F R O N T E N D &nbsp; D E V E L O P E R
-    </font>
-  </p>
-
-  <p>
-    <i><font color="#A99A88">Somewhere between code and cinema.</font></i>
-  </p>
-
-  <p>
-    <a href="https://github.com/utkirovoboburbek">
-      <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&logo=github&logoColor=C9BBAA">
-    </a>
-    <a href="https://t.me/mcenjey">
-      <img src="https://img.shields.io/badge/Telegram-0D0D0D?style=flat-square&logo=telegram&logoColor=B45A4A">
-    </a>
-  </p>
+<!-- Typing SVG: Monologue Style -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=600&size=18&duration=3500&pause=1200&color=D9534F&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=70&lines=Building+software+at+2%3A00+AM+under+neon+lights.;Every+commit+is+a+frame+shot+at+24fps." alt="Typing SVG" />
+</a>
 
 </div>
 
 ---
 
-<div align="center">
-  <h3><font color="#B45A4A">01 — THE TOOLKIT</font></h3>
-  <img src="https://skillicons.dev/icons?i=react,vue,js,ts,tailwind,git,github,vscode,figma&theme=dark">
-</div>
+### `01 // THE PROTAGONIST`
 
-<br>
-
-<div align="center">
-  <h3><font color="#B45A4A">02 — SELECTED FRAGMENTS</font></h3>
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><font color="#C77B69">01 / FILM ARCHIVE</font></h4>
-      <font color="#A99A88">
-        A cinematic journey through films, stories and moments that stay.
-      </font>
-    </td>
-    <td width="50%" valign="top">
-      <h4><font color="#C77B69">02 / DIGITAL ARCHIVE</font></h4>
-      <font color="#A99A88">
-        A personal collection of ideas, memories and inspirations.
-      </font>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<div align="center">
-  <h3><font color="#B45A4A">03 — DIGITAL FOOTPRINT</font></h3>
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=utkirovoboburbek&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=B45A4A&icon_color=7D9B76&text_color=C9BBAA">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkirovoboburbek&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=B45A4A&text_color=C9BBAA">
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-  <p><font color="#B45A4A">CREATE. EXPLORE. REPEAT.</font></p>
-
-  <i><font color="#8C8175">A little bit of code, a little bit of cinema.</font></i>
-
-  <br><br>
-
-  <sub><font color="#6F665E">UTKIROV BOBURBEK · 2026</font></sub>
-
-</div>
-```
+```text
+FRAME RATE  : 24 fps (Step-printed motion blur)
+LOCATION    : Chungking Mansions, Tsim Sha Tsui // Localhost
+MOOD        : Nostalgic, nocturnal, slightly out of focus
+SOUNDTRACK  : Yumeji's Theme — Shigeru Umebayashi
