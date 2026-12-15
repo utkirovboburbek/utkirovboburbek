@@ -26,9 +26,8 @@ Front-end developer building responsive web apps, smooth motion transitions, and
 * <img src="https://cdn.simpleicons.org/html5/E34F26" height="15" alt="HTML5" /> <img src="https://cdn.simpleicons.org/css/1572B6" height="15" alt="CSS3" /> <img src="https://cdn.simpleicons.org/sass/CC6699" height="15" alt="Sass" /> **Interface & Styling:** Semantic HTML5 · Modular CSS3 & SCSS · Responsive Grids · Dark/Light Themes
 * <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="15" alt="JavaScript" /> <img src="https://cdn.simpleicons.org/typescript/3178C6" height="15" alt="TypeScript" /> **Scripts & State:** Modern JavaScript (ES6+) · TypeScript · Component Architecture · Async State
 * <img src="https://cdn.simpleicons.org/gsap/88CE02" height="15" alt="GSAP" /> <img src="https://cdn.simpleicons.org/react/61DAFB" height="15" alt="React" /> **Motion & Polish:** GSAP Timelines · Micro-Interactions · Smooth Transitions · Pixel & Spacing Precision
-* <img src="https://cdn.simpleicons.org/vite/646CFF" height="22" alt="Vite" /> <img src="https://cdn.simpleicons.org/git/F05032" height="22" alt="Git" /> <img src="https://cdn.simpleicons.org/figma/F24E1E" height="22" alt="Figma" /> <img * <img src="https://cdn.simpleicons.org/vite/646CFF" height="18" alt="Vite" /> <img src="https://cdn.simpleicons.org/git/F05032" height="18" alt="Git" /> <img src="https://cdn.simpleicons.org/figma/F24E1E" height="18" alt="Figma" /> #### **Build & Deploy:** Vite · Git & GitHub · Figma Handoff · DevTools Profiling · Netlify & Vercel
-
----
+* <img src="https://cdn.simpleicons.org/vite/646CFF" height="22" alt="Vite" /> <img src="https://cdn.simpleicons.org/git/F05032" height="22" alt="Git" /> <img src="https://cdn.simpleicons.org/figma/F24E1E" height="22" alt="Figma" />
+* <img src="https://cdn.simpleicons.org/vite/646CFF" height="18" alt="Vite" /> <img src="https://cdn.simpleicons.org/git/F05032" height="18" alt="Git" /> <img src="https://cdn.simpleicons.org/figma/F24E1E" height="18" alt="Figma" /> #### **Build & Deploy:** Vite · Git & GitHub · Figma Handoff · DevTools Profiling · Netlify & Vercel
 
 ### `02 // WEB ARSENAL`
 
