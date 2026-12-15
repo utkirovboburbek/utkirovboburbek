@@ -1,72 +1,72 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:080B12,50:101B2D,100:080B12&text=BOBURBEK&fontSize=65&fontColor=E8EDF5&fontAlignY=45&desc=FRONTEND%20DEVELOPER&descSize=13&descAlignY=72&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080B0C,35:14201D,70:3B2426,100:080B0C&text=BOBURBEK&fontSize=72&fontColor=E8DCD0&fontAlignY=40&desc=somewhere%20between%20code%20and%20cinema&descSize=14&descColor=C7AFA1&descAlignY=60" width="100%" />
 
 <br/>
 
-**Building digital experiences with clarity and purpose.**
+### 01:47 AM — Somewhere in Hong Kong.
+
+*The city never sleeps. Neither do ideas.*
 
 <br/>
 
-<a href="https://github.com/utkirovoboburbek">GitHub</a>
-&nbsp; / &nbsp;
-<a href="https://t.me/mcenjey">Telegram</a>
-&nbsp; / &nbsp;
-<a href="mailto:boburbek.utkirov@gmail.com">Email</a>
+<a href="https://github.com/utkirovoboburbek">GITHUB</a>
+&nbsp; · &nbsp;
+<a href="https://t.me/mcenjey">TELEGRAM</a>
+&nbsp; · &nbsp;
+<a href="mailto:boburbek.utkirov@gmail.com">EMAIL</a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1200&color=7CA9D8&center=true&vCenter=true&width=440&lines=Code+with+intention.;Design+with+feeling.;Create+something+meaningful." />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=15&duration=4000&pause=1500&color=C69B83&center=true&vCenter=true&width=450&lines=Writing+code+after+midnight.;Collecting+moments%2C+not+just+pixels.;Some+things+are+better+left+unfinished." />
 
 </div>
 
 ---
 
-### ABOUT
-
-I'm **Boburbek Utkirov**, a frontend developer passionate about creating elegant, interactive and user-focused digital experiences.
-
-I believe great interfaces are built through a balance of thoughtful design, clean code and attention to detail.
-
-My interests extend beyond development into cinema, visual storytelling and creative technology.
-
----
-
-### TECH STACK
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,react,vue,tailwind,bootstrap,git,github,vscode,figma&theme=dark" />
+### 01 — THE TOOLS
+
+*Different languages. One creative process.*
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind,git,github,vscode,figma&theme=dark" />
 
 </div>
 
 ---
 
-### SELECTED PROJECTS
+<div align="center">
 
-**01 — Interactive Film Archive**
+### 02 — SELECTED FRAGMENTS
 
-A cinematic digital experience exploring films, directors and visual storytelling through immersive interfaces and interactive design.
+*Little things from a digital world.*
 
-`Frontend` `UI/UX` `Motion`
+</div>
 
-**02 — Personal Digital Archive**
+**01 / Film Archive**
 
-A personal digital space for collecting and organizing ideas, projects, quotes, music, films and books.
+A place for films, memories, directors and stories that stay long after the screen fades to black.
 
-`Web Development` `Minimalism` `Digital Collection`
+`CINEMA` · `DESIGN` · `FRONTEND`
+
+**02 / Personal Archive**
+
+A collection of thoughts, music, books, images and everything worth remembering.
+
+`ARCHIVE` · `CREATIVITY` · `WEB`
 
 ---
 
-### GITHUB
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=utkirovoboburbek&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8AB4E8&icon_color=8AB4E8&text_color=C9D1D9&rank_icon=github" width="85%" />
+### 03 — DIGITAL FOOTPRINT
+
+<img src="https://github-readme-stats.vercel.app/api?username=utkirovoboburbek&show_icons=true&hide_border=true&bg_color=080B0C&title_color=C69B83&icon_color=9A7060&text_color=D5C8BC&rank_icon=github" width="85%" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=utkirovoboburbek&bg_color=0D1117&color=8AB4E8&line=477DBB&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=utkirovoboburbek&bg_color=080B0C&color=C69B83&line=8B6659&point=E8DCD0&area=true&hide_border=true" width="100%" />
 
 </div>
 
@@ -74,7 +74,13 @@ A personal digital space for collecting and organizing ideas, projects, quotes, 
 
 <div align="center">
 
-**CREATE. EXPLORE. REPEAT.**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:8B6659,100:080B0C" width="100%" />
+
+<br/>
+
+### "A LAST GOOD NIGHT."
+
+*Somewhere, someone is still writing their story.*
 
 <br/>
 
