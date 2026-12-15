@@ -1,7 +1,7 @@
 <div align="center">
 
 # BOBURBEK UTKIROV
-### `24fps Web Craft · Nocturnal UI · Cinema & Sound Archives`
+### `24fps Web Craft · Nocturnal UI · Interactive Front-End`
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1100&color=C9184A&center=true&vCenter=true&multiline=false&repeat=true&width=640&height=36&lines=Crafting+interactive+interfaces+after+midnight.;Where+Wong+Kar-wai+frames+meet+clean+front-end+code." alt="Typing SVG" />
@@ -11,7 +11,7 @@
 
 <img src="https://img.shields.io/badge/FRAME%20RATE-24%20FPS-0f0a0c?style=for-the-badge&labelColor=590d22&color=f4d58d" />
 <img src="https://img.shields.io/badge/UI%20STATE-NOCTURNAL%20%2F%20DARK-0f0a0c?style=for-the-badge&labelColor=1d2d44&color=e5e5e5" />
-<img src="https://img.shields.io/badge/SOUNDTRACK-SCORE%20%26%20SADCore-0f0a0c?style=for-the-badge&labelColor=3d0814&color=ff758f" />
+<img src="https://img.shields.io/badge/MOTION-GSAP%20%26%20MICRO--UI-0f0a0c?style=for-the-badge&labelColor=3d0814&color=ff758f" />
 
 </div>
 
@@ -21,12 +21,12 @@
 
 > *"We are all passing each other in the night — some in neon rain, some inside a browser tab."*
 
-Front-end developer crafting interactive web interfaces, motion-driven pages, and personal cinema & music archives. Focused on **atmosphere, pacing, and visual detail** rather than generic templates.
+Front-end developer building responsive web apps, smooth motion transitions, and moody dark-mode interfaces. Focused on **typography, spatial rhythm, and tactile interactions** across modern browsers.
 
-* **Web & UI:** HTML5 · CSS3 / SCSS · JavaScript · TypeScript · React · Vue · GSAP
-* **Workflow & Tools:** Git & GitHub · Vite · Figma · VS Code · Browser DevTools · Netlify / Vercel
-* **Cinema & Sound:** Wong Kar-wai aesthetics, 35mm mood, personal playlists, and media archives
-* **Late Shift:** Night coding, quiet scores, minimalism, and UI polish
+* **Interface & Styling:** Semantic HTML5 · Modular CSS3 & SCSS · Responsive Grids · Dark/Light Themes
+* **Scripts & State:** Modern JavaScript (ES6+) · TypeScript · Component Architecture · Async State
+* **Motion & Polish:** GSAP Timelines · Micro-Interactions · Smooth Transitions · Pixel & Spacing Precision
+* **Build & Deploy:** Vite · Git & GitHub · Figma Handoff · DevTools Profiling · Netlify & Vercel
 
 ---
 
@@ -42,17 +42,7 @@ Front-end developer crafting interactive web interfaces, motion-driven pages, an
 
 ---
 
-### `03 // REELS & ARCHIVES`
-
-| Reel | Project / Archive | Craft & Stack | Notes |
-| :--- | :--- | :--- | :--- |
-| **REEL 01** | **Wong Kar-wai Film Archive** | `HTML` `SCSS` `TypeScript` `GSAP` | Bilingual copy, still galleries, and atmospheric canvas effects |
-| **REEL 02** | **Personal Culture & Media Vault** | `TypeScript` `SCSS` `Motion` | Films, music, quotes, and personal projects archive |
-| **REEL 03** | **Interactive Web Prototypes** | `JavaScript` `CSS` `Animations` | Micro-interactions, modals, and experimental layouts |
-
----
-
-### `04 // SIGNAL & CONTACT`
+### `03 // SIGNAL & CONTACT`
 
 <div align="center">
 
