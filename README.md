@@ -1,48 +1,30 @@
-# Boburbek Utkirov
+\<!-- Animated name -->
 
-**Full-Stack Developer**
+\<h1 align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Boburbek+Utkirov](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=30\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=500\&lines=Boburbek+Utkirov)" alt="Boburbek Utkirov" /> \</h1>
 
-Building for the web. Learning by creating. Improving with every project.
+\<h3 align="center">Full-Stack Developer\</h3>
 
----
+\<p align="center">   Building digital experiences, one line at a time. \</p>
 
-### About
+###
 
-I'm an aspiring Full-Stack Developer interested in building modern web applications and understanding how software works from frontend to backend.
+### ⚙️ Tech Stack
 
-I enjoy exploring new technologies, solving problems, and turning ideas into practical solutions.
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,postgres,mongodb,git,github,vscode&perline=7](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,postgres,mongodb,git,github,vscode\&perline=7)" /> \</p>
 
-- Based in Uzbekistan
-- Focused on Full-Stack Development
-- Interested in clean code, scalable systems, and software architecture
-- Always learning. Always building.
+### 📬 Contact
 
-### Tech Stack
-
-**Languages**
-`JavaScript` · `TypeScript` · `Python`
-
-**Frontend**
-`HTML` · `CSS` · `React` · `Next.js`
-
-**Backend**
-`Node.js` · `Express.js`
-
-**Database & Tools**
-`PostgreSQL` · `MongoDB` · `Git` · `GitHub`
-
-### GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent)
+\<p>
+&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="YOUR_LINKEDIN_URL">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="YOUR_TELEGRAM_URL">
+&#x20;   \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square\&logo=telegram\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-### Connect
-
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](YOUR_LINKEDIN_URL)
-
----
-
-<sub>Focused on progress, driven by curiosity.</sub>
