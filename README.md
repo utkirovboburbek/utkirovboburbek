@@ -1,30 +1,60 @@
-\<!-- Animated name -->
+<div align="center">
 
-\<h1 align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Boburbek+Utkirov](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=30\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=500\&lines=Boburbek+Utkirov)" alt="Boburbek Utkirov" /> \</h1>
+# 👋 Salom, men Utkirov Boburbek
 
-\<h3 align="center">Full-Stack Developer\</h3>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Frontend+Developer+%7C+UI+%26+Motion+Enthusiast;React+%E2%80%A2+Vue+%E2%80%A2+TypeScript+%E2%80%A2+SCSS;Crafting+Interactive+Web+%26+Digital+Archives" alt="Typing SVG" />
+</a>
 
-\<p align="center">   Building digital experiences, one line at a time. \</p>
+<br/>
 
-###
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SIZNING_TELEGRAM)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SIZNING_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boburbek.uthkirov@gmail.com)
 
-### ⚙️ Tech Stack
+</div>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,postgres,mongodb,git,github,vscode&perline=7](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,postgres,mongodb,git,github,vscode\&perline=7)" /> \</p>
+<br/>
 
-### 📬 Contact
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Men haqimda</h3>
+      <ul>
+        <li><b>Frontend &amp; Web:</b> React, Vue, TypeScript, JavaScript, HTML5, SCSS/CSS3</li>
+        <li><b>Estetika:</b> Dark &amp; Minimalist UI, silliq animatsiyalar (GSAP)</li>
+        <li><b>Arxitektura:</b> Modulli va tartibli kod tuzilmasi</li>
+        <li><b>Aloqa:</b> <code>boburbek.uthkirov@gmail.com</code></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 Loyihalar</h3>
+      <ul>
+        <li><b>Interactive Film Archive</b> — vizual effektlar, animatsiyalar va ikki tilli interfeysga ega interaktiv veb-arxiv.</li>
+        <li><b>Personal Digital Archive</b> — loyihalar, iqtiboslar, musiqa, kino va kitoblar bo‘limlariga ega ko‘p sahifali veb-sayt.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-\<p>
-&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_TELEGRAM_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square\&logo=telegram\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<br/>
 
----
+### 🛠 Tech Stack
 
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,react,vue,tailwind,bootstrap,git,github,vscode,figma,netlify&perline=7" />
+  </a>
+</div>
+
+<br/>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkhirovboburbek/utkhirovboburbek/gh-pages/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkhirovboburbek/utkhirovboburbek/gh-pages/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/utkhirovboburbek/utkhirovboburbek/gh-pages/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
