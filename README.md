@@ -1,85 +1,73 @@
 <div align="center">
-  <!-- Yuqori qism: Dinamik yozuv animatsiyasi -->
+  <!-- Wong Kar-wai tungi neon estetikasi: dinamik yozuv animatsiyasi -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Boburbek+Utkirov+%F0%9F%91%8B;Frontend+%26+Creative+Web+Developer;Building+Atmospheric+%26+Interactive+Web" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&pause=1600&color=FF2A6D&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Boburbek+Utkirov+%F0%9F%8C%86;Frontend+%26+Creative+Web+Developer;Late-Night+Neon+%2C+Motion+%26+Minimalism;In+the+Mood+for+Clean+Code+%26+Atmosphere" alt="Typing SVG" />
   </a>
 
   <p align="center">
-    <i>Crafting clean code, interactive animations, and minimalist digital experiences.</i>
+    <i>Neon lights in midnight rain, quiet frames, and expressive interfaces that linger after the screen fades.</i>
   </p>
 
   <!-- Ijtimoiy tarmoqlar va aloqa -->
   <p align="center">
     <a href="https://t.me/boburbekutkirov">
-      <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+      <img src="https://img.shields.io/badge/Telegram-FF2A6D?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
     <a href="https://linkedin.com/in/boburbekutkirov">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-D97706?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://instagram.com/boburbekutkirov">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-9D174D?style=for-the-badge&logo=instagram&logoColor=FBBF24" alt="Instagram" />
     </a>
     <a href="mailto:boburbek.utkirov10@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+      <img src="https://img.shields.io/badge/Gmail-B91C1C?style=for-the-badge&logo=gmail&logoColor=FDE68A" alt="Gmail" />
     </a>
   </p>
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 🎞 About Me
 
-- 🔭 Currently building **interactive personal archives & aesthetic web projects**
-- 🎨 Passionate about **UI/UX design, dark minimalism, and smooth web animations**
-- 🎬 Cinema enthusiast, music curator, and Formula 1 follower
-- 📫 Reach me at: **boburbek.utkirov10@gmail.com**
+- 🌃 Currently crafting **interactive personal archives, motion-driven sites, and nocturnal web aesthetics**
+- 🕯 Drawn to **moody color grading, subtle micro-interactions, and unhurried visual storytelling**
+- 🎬 Cinema lover, soundtrack & playlist curator, and Formula 1 follower
+- ✉️ Reach me at: **boburbek.utkirov10@gmail.com**
 
 ---
 
-### 🛠 Tech Stack & Tools
+### 🏮 Tech Stack & Tools
 
 <div align="center">
 
 #### Core & Languages
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
-![SASS](https://img.shields.io/badge/SASS%2FSCSS-0D1117?style=for-the-badge&logo=sass&logoColor=CC6699)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+🟥 **HTML5** &nbsp;·&nbsp; 🟦 **CSS3** &nbsp;·&nbsp; 🟪 **SASS / SCSS** &nbsp;·&nbsp; 🟨 **JavaScript** &nbsp;·&nbsp; 🟦 **TypeScript**
 
 #### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-0D1117?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![GSAP](https://img.shields.io/badge/GSAP_Animations-0D1117?style=for-the-badge&logo=greensock&logoColor=88CE02)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC)
+🟦 **React** &nbsp;·&nbsp; 🟩 **Vue.js** &nbsp;·&nbsp; 🟨 **GSAP** &nbsp;·&nbsp; 🟦 **Tailwind CSS**
 
 #### Tools & Deployment
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
-![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=646CFF)
-![Netlify](https://img.shields.io/badge/Netlify-0D1117?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=white)
+🟥 **Git** &nbsp;·&nbsp; ⬜ **GitHub** &nbsp;·&nbsp; 🟦 **VS Code** &nbsp;·&nbsp; 🟨 **Vite** &nbsp;·&nbsp; 🟩 **Netlify** &nbsp;·&nbsp; ⬜ **Vercel**
 
 </div>
 
 ---
 
-### 📊 GitHub Analytics
+### 🎞 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=utkirovboburbek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkirovboburbek&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=utkirovboburbek&show_icons=true&title_color=FF2A6D&text_color=FDE68A&icon_color=F59E0B&bg_color=0B0612&hide_border=true" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkirovboburbek&layout=compact&title_color=FF2A6D&text_color=FDE68A&bg_color=0B0612&hide_border=true" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=utkirovboburbek&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=utkirovboburbek&background=0B0612&border=FF2A6D&stroke=FF2A6D&ring=FF2A6D&fire=F59E0B&currStreakLabel=FBBF24&sideLabels=FDE68A&currStreakNum=FF2A6D&sideNums=F59E0B&dates=A78BFA&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:38BDF8&height=90&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&animation=twinkling&color=0:0B0612,50:881337,100:D97706&height=95&section=footer" width="100%" />
 </div>
