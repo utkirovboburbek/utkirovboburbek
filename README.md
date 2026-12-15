@@ -1,9 +1,12 @@
 <div align="center">
-
-<a href="https://git.io/typing-svg">
+  <!-- Sekinroq va o'ychan "..." animatsiyali qiya sarlavha -->
+  <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&style=italic&weight=600&size=32&duration=1400&pause=900&color=FBBF24&center=true&vCenter=true&repeat=true&width=680&lines=Hi%2C+I'm+Boburbek+Utkirov;Hi%2C+I'm+Boburbek+Utkirov.;Hi%2C+I'm+Boburbek+Utkirov..;Hi%2C+I'm+Boburbek+Utkirov..." alt="Hi, I'm Boburbek Utkirov" />
   </a>
 
+  <p align="center">
+    <i>Quiet frames, midnight lights, and interfaces built with care.</i>
+  </p>
 
   <!-- Profil ko'rishlar soni va havolalar -->
   <p align="center">
@@ -23,36 +26,29 @@
   </p>
 </div>
 
+---
 
+### 🎞 About Me
+
+- 🌃 Crafting **interactive personal archives, motion-driven sites, and nocturnal web aesthetics**
+- 🕯 Drawn to **moody color grading, subtle micro-interactions, and unhurried visual storytelling**
+- 🎬 Cinema lover, soundtrack & playlist curator, and Formula 1 follower
+- ✉️ Reach me at: **boburbek.utkirov10@gmail.com**
+
+---
 
 ### 🏮 Tech Stack & Tools
 
 <div align="center">
 
 #### Core & Languages
-![HTML5](https://img.shields.io/badge/HTML5-090712?style=for-the-badge&logo=html5&logoColor=F59E0B)
-![CSS3](https://img.shields.io/badge/CSS3-090712?style=for-the-badge&logo=css3&logoColor=60A5FA)
-![SASS](https://img.shields.io/badge/SASS%2FSCSS-090712?style=for-the-badge&logo=sass&logoColor=E879F9)
-![JavaScript](https://img.shields.io/badge/JavaScript-090712?style=for-the-badge&logo=javascript&logoColor=FBBF24)
-![TypeScript](https://img.shields.io/badge/TypeScript-090712?style=for-the-badge&logo=typescript&logoColor=818CF8)
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts&perline=5&theme=dark" alt="Core & Languages" />
 
-#### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-090712?style=for-the-badge&logo=react&logoColor=38BDF8)
-![Vue.js](https://img.shields.io/badge/Vue.js-090712?style=for-the-badge&logo=vue.js&logoColor=34D399)
-![GSAP](https://img.shields.io/badge/GSAP_Animations-090712?style=for-the-badge&logo=greensock&logoColor=FBBF24)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-090712?style=for-the-badge&logo=tailwind-css&logoColor=2DD4BF)
-![Node.js](https://img.shields.io/badge/Node.js-090712?style=for-the-badge&logo=nodedotjs&logoColor=A3E635)
+#### Frameworks, Libraries & UI
+<img src="https://skillicons.dev/icons?i=react,vue,tailwind,bootstrap,threejs,nodejs,npm&perline=7&theme=dark" alt="Frameworks & Libraries" />
 
-#### Tools & Deployment
-![Git](https://img.shields.io/badge/Git-090712?style=for-the-badge&logo=git&logoColor=F59E0B)
-![GitHub](https://img.shields.io/badge/GitHub-090712?style=for-the-badge&logo=github&logoColor=FDE68A)
-![VS Code](https://img.shields.io/badge/VS_Code-090712?style=for-the-badge&logo=visual-studio-code&logoColor=60A5FA)
-![Figma](https://img.shields.io/badge/Figma-090712?style=for-the-badge&logo=figma&logoColor=C084FC)
-![Vite](https://img.shields.io/badge/Vite-090712?style=for-the-badge&logo=vite&logoColor=FBBF24)
-![npm](https://img.shields.io/badge/npm-090712?style=for-the-badge&logo=npm&logoColor=F59E0B)
-![Netlify](https://img.shields.io/badge/Netlify-090712?style=for-the-badge&logo=netlify&logoColor=2DD4BF)
-![Vercel](https://img.shields.io/badge/Vercel-090712?style=for-the-badge&logo=vercel&logoColor=FDE68A)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-090712?style=for-the-badge&logo=githubpages&logoColor=818CF8)
+#### Tools, Design & Deployment
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vite,webpack,netlify,vercel&perline=8&theme=dark" alt="Tools & Deployment" />
 
 </div>
 
