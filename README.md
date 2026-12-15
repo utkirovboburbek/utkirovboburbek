@@ -1,8 +1,6 @@
 <div align="center">
-  <!-- Qiymatli qiya shriftdagi yozuv -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&style=italic&size=32&duration=2200&pause=4000&color=FBBF24&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Boburbek+Utkirov" alt="Hi, I'm Boburbek Utkirov" />
-  </a>
+  <!-- Aniq qiya (italic) shriftda yumshoq animatsiyali sarlavha -->
+  <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 95' width='760' height='95'%3E%3Cstyle%3E.txt%7Bfont-family:'Georgia','Times New Roman',serif;font-style:italic;font-weight:600;font-size:40px;fill:%23FBBF24;animation:floatGlow 3.6s ease-in-out infinite;%7D@keyframes floatGlow%7B0%,100%25%7Btransform:translateY(4px);opacity:0.86;%7D50%25%7Btransform:translateY(-3px);opacity:1;%7D%7C/style%3E%3Ctext x='50%25' y='58' dominant-baseline='middle' text-anchor='middle' class='txt'%3EHi, I'm Boburbek Utkirov%3C/text%3E%3C/svg%3E" alt="Hi, I'm Boburbek Utkirov" />
 
   <p align="center">
     <i>Quiet frames, midnight lights, and interfaces built with care.</i>
