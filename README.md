@@ -8,18 +8,18 @@
     <i>Crafting clean code, interactive animations, and minimalist digital experiences.</i>
   </p>
 
-  <!-- Profil ko'rishlar soni va havolalar -->
+  <!-- Ijtimoiy tarmoqlar va aloqa -->
   <p align="center">
-    <a href="https://t.me/YOUR_TELEGRAM" target="_blank">
+    <a href="https://t.me/boburbekutkirov">
       <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
-    <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+    <a href="https://linkedin.com/in/boburbekutkirov">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank">
+    <a href="https://instagram.com/boburbekutkirov">
       <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <a href="mailto:boburbek.uthkirov@gmail.com">
+    <a href="mailto:boburbek.utkirov10@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
   </p>
@@ -32,7 +32,7 @@
 - 🔭 Currently building **interactive personal archives & aesthetic web projects**
 - 🎨 Passionate about **UI/UX design, dark minimalism, and smooth web animations**
 - 🎬 Cinema enthusiast, music curator, and Formula 1 follower
-- 📫 Reach me at: **boburbek.uthkirov@gmail.com**
+- 📫 Reach me at: **boburbek.utkirov10@gmail.com**
 
 ---
 
@@ -68,14 +68,14 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=utkirovboburbek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkirovboburbek&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=utkirovboburbek&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
 ---
