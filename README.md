@@ -1,12 +1,9 @@
 <div align="center">
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&style=italic&weight=600&size=32&duration=500&pause=250&color=FBBF24&center=true&vCenter=true&repeat=true&width=680&lines=Hi%2C+I'm+Boburbek+Utkirov;Hi%2C+I'm+Boburbek+Utkirov.;Hi%2C+I'm+Boburbek+Utkirov..;Hi%2C+I'm+Boburbek+Utkirov..." alt="Hi, I'm Boburbek Utkirov" />
+<a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&style=italic&weight=600&size=32&duration=1400&pause=900&color=FBBF24&center=true&vCenter=true&repeat=true&width=680&lines=Hi%2C+I'm+Boburbek+Utkirov;Hi%2C+I'm+Boburbek+Utkirov.;Hi%2C+I'm+Boburbek+Utkirov..;Hi%2C+I'm+Boburbek+Utkirov..." alt="Hi, I'm Boburbek Utkirov" />
   </a>
 
-  <p align="center">
-    <i>Quiet frames, midnight lights, and interfaces built with care.</i>
-  </p>
 
   <!-- Profil ko'rishlar soni va havolalar -->
   <p align="center">
