@@ -23,16 +23,7 @@
   </p>
 </div>
 
----
 
-### 🎞 About Me
-
-- 🌃 Crafting **interactive personal archives, motion-driven sites, and nocturnal web aesthetics**
-- 🕯 Drawn to **moody color grading, subtle micro-interactions, and unhurried visual storytelling**
-- 🎬 Cinema lover, soundtrack & playlist curator, and Formula 1 follower
-- ✉️ Reach me at: **boburbek.utkirov10@gmail.com**
-
----
 
 ### 🏮 Tech Stack & Tools
 
