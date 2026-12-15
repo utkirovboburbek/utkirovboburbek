@@ -1,21 +1,17 @@
-### Boburbek Utkirov
+<div align="center">
 
-`Nocturnal UI · Motion & Front-End · Cinema & Sound`
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3500&pause=1200&color=E0A96D&center=true&vCenter=true&multiline=false&repeat=true&width=460&height=46&lines=boburbek+utkirov;24fps+web+craft" alt="boburbek utkirov" />
+</a>
 
-Building calm, expressive interfaces, subtle motion, and personal archives with care for spacing, rhythm, and small details.
+<br>
 
----
+`nocturnal ui · motion · front-end`
 
-#### Now
-* Crafting interactive web pages, smooth transitions, and moody dark-mode UIs
-* Curating personal film, music, and visual archives
+</div>
 
-#### Stack
-`HTML` · `SCSS / CSS` · `JavaScript` · `TypeScript` · `React` · `Vue` · `GSAP` · `Git`
+> *Quiet frames, slow transitions, and interfaces that stay in memory.*
 
-#### Links
-[GitHub](https://github.com/utkirovboburbek) · [Telegram](https://t.me/TELEGRAM_USERNAME) · [Letterboxd](https://letterboxd.com/LETTERBOXD_USERNAME) · [Gmail](mailto:your-email@gmail.com)
-
----
-
-*Some things don't need noise to stand out.*
+```text
+currently   building interactive web spaces & personal archives
+mood        late nights · 35mm grain · subtle motion
